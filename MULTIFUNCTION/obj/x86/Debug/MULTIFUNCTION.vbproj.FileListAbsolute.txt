@@ -1,0 +1,8 @@
+C:\Users\alosk\documents\visual studio 2010\Projects\MULTIFUNCTION\MULTIFUNCTION\bin\Debug\MULTIFUNCTION.exe
+C:\Users\alosk\documents\visual studio 2010\Projects\MULTIFUNCTION\MULTIFUNCTION\bin\Debug\MULTIFUNCTION.pdb
+C:\Users\alosk\documents\visual studio 2010\Projects\MULTIFUNCTION\MULTIFUNCTION\bin\Debug\MULTIFUNCTION.xml
+C:\Users\alosk\documents\visual studio 2010\Projects\MULTIFUNCTION\MULTIFUNCTION\obj\x86\Debug\ConsoleApplication1.Resources.resources
+C:\Users\alosk\documents\visual studio 2010\Projects\MULTIFUNCTION\MULTIFUNCTION\obj\x86\Debug\MULTIFUNCTION.vbproj.GenerateResource.Cache
+C:\Users\alosk\documents\visual studio 2010\Projects\MULTIFUNCTION\MULTIFUNCTION\obj\x86\Debug\MULTIFUNCTION.exe
+C:\Users\alosk\documents\visual studio 2010\Projects\MULTIFUNCTION\MULTIFUNCTION\obj\x86\Debug\MULTIFUNCTION.xml
+C:\Users\alosk\documents\visual studio 2010\Projects\MULTIFUNCTION\MULTIFUNCTION\obj\x86\Debug\MULTIFUNCTION.pdb
